@@ -1,0 +1,19 @@
+# Settings for Cloudflare Workers (the place where our backend runs)
+name = "balochistan-tourism-api"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+# nodejs_compat lets the MongoDB driver and bcryptjs use Node features
+compatibility_flags = ["nodejs_compat"]
+
+# Workers AI: gives us c.env.AI so we can call the AI model
+[ai]
+binding = "AI"
+
+# Normal (non secret) settings. Add your live frontend link here later, separated by a comma.
+[vars]
+ALLOWED_ORIGINS = "http://localhost:5173"
+
+# SECRETS are NOT written here. Set them with:
+#   npx wrangler secret put MONGODB_URI
+#   npx wrangler secret put JWT_SECRET
+# For local testing they live in server/.dev.vars (ignored by Git).

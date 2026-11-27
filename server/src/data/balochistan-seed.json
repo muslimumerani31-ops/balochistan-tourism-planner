@@ -1,0 +1,687 @@
+{
+  "_readme": "Starter data for the Balochistan Tourism and Safety Planner. Put this file in /server/src/data/. verified=false means YOU must check the item on a trusted source (Wikipedia, official pages, Google Maps) before setting it to true. Risk levels and best seasons are the author's suggestions, not official advice.",
+  "divisionsNote": "11 divisions (Wikipedia, 2026). The July 2026 notification as reported by Dawn and ARY gives 41 districts; Wikipedia's table sums to 42. Show district names, not a total. Sibi division is spelled Siwi, Sevi, Sivi or Sui by different outlets; the app uses 'Sibi (Siwi)'.",
+  "divisions": [
+    {
+      "name": "Makran",
+      "hq": "Turbat",
+      "districts": [
+        "Gwadar",
+        "Kech",
+        "Panjgur",
+        "Tump"
+      ]
+    },
+    {
+      "name": "Quetta",
+      "hq": "Quetta",
+      "districts": [
+        "Quetta East",
+        "Quetta West",
+        "Mastung"
+      ]
+    },
+    {
+      "name": "Pishin",
+      "hq": "Pishin",
+      "districts": [
+        "Pishin",
+        "Killa Abdullah",
+        "Chaman",
+        "Barshore"
+      ]
+    },
+    {
+      "name": "Khuzdar",
+      "hq": "Khuzdar",
+      "districts": [
+        "Khuzdar",
+        "Kalat",
+        "Surab",
+        "Wadh"
+      ]
+    },
+    {
+      "name": "Lasbela",
+      "hq": "Lasbela",
+      "districts": [
+        "Lasbela",
+        "Hub",
+        "Awaran"
+      ]
+    },
+    {
+      "name": "Rakhshan",
+      "hq": "Kharan",
+      "districts": [
+        "Kharan",
+        "Chagai",
+        "Nushki",
+        "Washuk",
+        "Taftan"
+      ]
+    },
+    {
+      "name": "Sibi (Siwi)",
+      "hq": "Sibi",
+      "districts": [
+        "Sibi",
+        "Kachhi",
+        "Dera Bugti",
+        "Harnai"
+      ]
+    },
+    {
+      "name": "Koh-e-Sulaiman",
+      "hq": "Rakhni",
+      "districts": [
+        "Barkhan",
+        "Kohlu",
+        "North Dera Bugti (earlier Upper Dera Bugti)"
+      ]
+    },
+    {
+      "name": "Loralai",
+      "hq": "Loralai",
+      "districts": [
+        "Loralai",
+        "Ziarat",
+        "Duki",
+        "Musakhail"
+      ]
+    },
+    {
+      "name": "Zhob",
+      "hq": "Zhob",
+      "districts": [
+        "Zhob",
+        "Killa Saifullah",
+        "Sherani"
+      ]
+    },
+    {
+      "name": "Naseerabad",
+      "hq": "Dera Murad Jamali",
+      "districts": [
+        "Nasirabad",
+        "Jaffarabad",
+        "Jhal Magsi",
+        "Sohbatpur",
+        "Usta Muhammad"
+      ]
+    }
+  ],
+  "coastalRouteOrder": [
+    "Karachi (start)",
+    "Gadani Beach",
+    "Sonmiani Bay",
+    "Kund Malir Beach",
+    "Hingol National Park",
+    "Ormara Beach",
+    "Pasni Beach",
+    "Astola Island",
+    "Gwadar Hammerhead and Marine Drive",
+    "Jiwani Beach"
+  ],
+  "places": [
+    {
+      "id": "gadani-beach",
+      "name": "Gadani Beach",
+      "category": "sea",
+      "division": "Lasbela",
+      "district": "Hub",
+      "route": "coastal",
+      "routeOrder": 1,
+      "knownFor": "Long coastline near Hub and a well-known ship-breaking yard.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Swim only where locals swim and avoid the ship-breaking area.",
+      "mapQuery": "Gadani Beach Balochistan",
+      "verified": false
+    },
+    {
+      "id": "sonmiani-bay",
+      "name": "Sonmiani Bay and Miani Hor",
+      "category": "sea",
+      "division": "Lasbela",
+      "district": "Lasbela",
+      "route": "coastal",
+      "routeOrder": 2,
+      "knownFor": "Coastal lagoon known for mangroves and migratory birds.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Remote in places. Carry water and tell someone your route.",
+      "mapQuery": "Miani Hor Sonmiani Balochistan",
+      "verified": false
+    },
+    {
+      "id": "kund-malir-beach",
+      "name": "Kund Malir Beach",
+      "category": "sea",
+      "division": "Lasbela",
+      "district": "Lasbela (verify)",
+      "route": "coastal",
+      "routeOrder": 3,
+      "knownFor": "Wide golden beach where desert hills meet the Arabian Sea, on the Makran Coastal Highway.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Remote stretch with few facilities. Carry water, fuel and food, and avoid driving at night.",
+      "mapQuery": "Kund Malir Beach",
+      "verified": false
+    },
+    {
+      "id": "hingol-national-park",
+      "name": "Hingol National Park",
+      "category": "nature",
+      "division": "Lasbela",
+      "district": "Gwadar, Lasbela and Awaran (park spans three districts)",
+      "route": "coastal",
+      "routeOrder": 4,
+      "knownFor": "Pakistan's largest national park (about 6,100 sq km) with rock formations, canyons and wildlife.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Remote with little phone signal. Go in a group with a local guide.",
+      "mapQuery": "Hingol National Park",
+      "verified": false
+    },
+    {
+      "id": "princess-of-hope",
+      "name": "Princess of Hope",
+      "category": "nature",
+      "division": "Lasbela",
+      "district": "Lasbela (verify)",
+      "route": "coastal",
+      "routeOrder": 4,
+      "knownFor": "Natural rock formation beside the coastal highway in Hingol.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Roadside stop. Park safely and watch for fast traffic.",
+      "mapQuery": "Princess of Hope Balochistan",
+      "verified": false
+    },
+    {
+      "id": "buzi-pass",
+      "name": "Buzi Pass",
+      "category": "nature",
+      "division": "Lasbela",
+      "district": "Lasbela (verify)",
+      "route": "coastal",
+      "routeOrder": 4,
+      "knownFor": "Scenic mountain pass section in the Hingol area.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Check road condition before travelling.",
+      "mapQuery": "Buzi Pass Balochistan",
+      "verified": false
+    },
+    {
+      "id": "chandragup",
+      "name": "Chandragup Mud Volcano",
+      "category": "nature",
+      "division": "Lasbela",
+      "district": "Lasbela (verify)",
+      "route": "coastal",
+      "routeOrder": 4,
+      "knownFor": "Mud volcano in the Hingol area, visited as a natural wonder and a pilgrimage stop.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Follow local guidance and respect pilgrims.",
+      "mapQuery": "Chandragup Mud Volcano",
+      "verified": false
+    },
+    {
+      "id": "hinglaj-mata",
+      "name": "Hinglaj Mata Temple",
+      "category": "heritage",
+      "division": "Lasbela",
+      "district": "Lasbela (verify)",
+      "route": "coastal",
+      "routeOrder": 4,
+      "knownFor": "Ancient cave shrine in the Hingol canyon, visited by pilgrims.",
+      "bestSeason": "Spring pilgrimage season; check dates",
+      "riskLevel": "Medium",
+      "safetyNote": "Respect the shrine and local customs.",
+      "mapQuery": "Hinglaj Mata Temple",
+      "verified": false
+    },
+    {
+      "id": "ormara-beach",
+      "name": "Ormara Beach",
+      "category": "sea",
+      "division": "Makran",
+      "district": "Gwadar",
+      "route": "coastal",
+      "routeOrder": 5,
+      "knownFor": "Sandy beaches and a fishing town on the Makran Coastal Highway.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Limited facilities. Carry water and fuel.",
+      "mapQuery": "Ormara Beach",
+      "verified": false
+    },
+    {
+      "id": "pasni-beach",
+      "name": "Pasni Beach",
+      "category": "sea",
+      "division": "Makran",
+      "district": "Gwadar",
+      "route": "coastal",
+      "routeOrder": 6,
+      "knownFor": "Fishing harbour town with beaches and dunes.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Strong currents in some places. Ask local fishermen about safe swimming spots.",
+      "mapQuery": "Pasni Beach",
+      "verified": false
+    },
+    {
+      "id": "astola-island",
+      "name": "Astola Island (Haft Talar)",
+      "category": "sea",
+      "division": "Makran",
+      "district": "Gwadar",
+      "route": "coastal",
+      "routeOrder": 7,
+      "knownFor": "Offshore island reached by boat from Pasni, known for coral reefs, turtles and clear water. Not a roadside stop.",
+      "bestSeason": "Oct to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Boat trip depends on weather. Use a registered local boat with life jackets.",
+      "mapQuery": "Astola Island",
+      "verified": false
+    },
+    {
+      "id": "gwadar-hammerhead",
+      "name": "Gwadar Hammerhead and Marine Drive",
+      "category": "sea",
+      "division": "Makran",
+      "district": "Gwadar",
+      "route": "coastal",
+      "routeOrder": 8,
+      "knownFor": "The hammerhead headland, Koh-e-Batil viewpoint, Marine Drive and the bays on both sides.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Check local conditions and travel advisories before you go.",
+      "mapQuery": "Koh-e-Batil Gwadar",
+      "verified": false
+    },
+    {
+      "id": "jiwani-beach",
+      "name": "Jiwani Beach",
+      "category": "sea",
+      "division": "Makran",
+      "district": "Gwadar",
+      "route": "coastal",
+      "routeOrder": 9,
+      "knownFor": "Quiet beach and sunset spot near the western end of the coast.",
+      "bestSeason": "Nov to Feb",
+      "riskLevel": "Medium",
+      "safetyNote": "Border area. Check travel advisories and carry your ID.",
+      "mapQuery": "Jiwani Beach",
+      "verified": false
+    },
+    {
+      "id": "mirani-dam",
+      "name": "Mirani Dam",
+      "category": "nature",
+      "division": "Makran",
+      "district": "Kech",
+      "route": "makran-inland",
+      "routeOrder": 1,
+      "knownFor": "Large reservoir in Kech surrounded by rocky hills.",
+      "bestSeason": "Nov to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Do not swim in deep reservoir water.",
+      "mapQuery": "Mirani Dam Balochistan",
+      "verified": false
+    },
+    {
+      "id": "hoth-punno",
+      "name": "Hoth Punno Fort (Sassi Punnu legend)",
+      "category": "heritage",
+      "division": "Makran",
+      "district": "Kech",
+      "route": "makran-inland",
+      "routeOrder": 2,
+      "knownFor": "Historic site linked to the folk tale of Sassi and Punnu. Check the exact location and details first.",
+      "bestSeason": "Nov to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Confirm the site location with locals before travelling.",
+      "mapQuery": "Hoth Punno Kech",
+      "verified": false
+    },
+    {
+      "id": "singani-sar",
+      "name": "Singani Sar",
+      "category": "village",
+      "division": "Makran",
+      "district": "Kech",
+      "route": "makran-inland",
+      "routeOrder": 3,
+      "knownFor": "Village near Turbat linked to the poet Atta Shad.",
+      "bestSeason": "Nov to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Visit with a local host.",
+      "mapQuery": "Singani Sar Turbat",
+      "verified": false
+    },
+    {
+      "id": "tump-and-mand",
+      "name": "Tump and Mand",
+      "category": "village",
+      "division": "Makran",
+      "district": "Tump",
+      "route": "makran-inland",
+      "routeOrder": 4,
+      "knownFor": "Date-growing oasis towns in Makran.",
+      "bestSeason": "Nov to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Border area. Check travel advisories.",
+      "mapQuery": "Tump Balochistan",
+      "verified": false
+    },
+    {
+      "id": "quaid-residency",
+      "name": "Quaid-e-Azam Residency, Ziarat",
+      "category": "heritage",
+      "division": "Loralai",
+      "district": "Ziarat",
+      "route": "highlands",
+      "routeOrder": 2,
+      "knownFor": "Historic residency built in 1892 where Muhammad Ali Jinnah stayed in the summer of 1948 before moving to Quetta.",
+      "bestSeason": "Apr to Oct",
+      "riskLevel": "Medium",
+      "safetyNote": "Very cold in winter. Check road and weather conditions.",
+      "mapQuery": "Quaid-e-Azam Residency Ziarat",
+      "verified": false
+    },
+    {
+      "id": "ziarat-juniper",
+      "name": "Ziarat Juniper Forest",
+      "category": "nature",
+      "division": "Loralai",
+      "district": "Ziarat",
+      "route": "highlands",
+      "routeOrder": 3,
+      "knownFor": "Pakistan's largest juniper forest and a UNESCO biosphere reserve (2013).",
+      "bestSeason": "Apr to Oct",
+      "riskLevel": "Medium",
+      "safetyNote": "Do not light fires or damage trees.",
+      "mapQuery": "Ziarat Juniper Forest",
+      "verified": false
+    },
+    {
+      "id": "hanna-lake",
+      "name": "Hanna Lake",
+      "category": "nature",
+      "division": "Quetta",
+      "district": "Quetta (verify East or West)",
+      "route": "highlands",
+      "routeOrder": 1,
+      "knownFor": "Mountain lake near Quetta.",
+      "bestSeason": "Mar to Oct",
+      "riskLevel": "Medium",
+      "safetyNote": "Check local conditions and advisories for Quetta before you go.",
+      "mapQuery": "Hanna Lake Quetta",
+      "verified": false
+    },
+    {
+      "id": "urak-valley",
+      "name": "Urak Valley",
+      "category": "nature",
+      "division": "Quetta",
+      "district": "Quetta (verify East or West)",
+      "route": "highlands",
+      "routeOrder": 1,
+      "knownFor": "Valley near Quetta known for orchards.",
+      "bestSeason": "Apr to Oct",
+      "riskLevel": "Medium",
+      "safetyNote": "Check local conditions before you go.",
+      "mapQuery": "Urak Valley Quetta",
+      "verified": false
+    },
+    {
+      "id": "hazarganji-chiltan",
+      "name": "Hazarganji-Chiltan National Park",
+      "category": "nature",
+      "division": "Quetta",
+      "district": "Quetta (verify East or West)",
+      "route": "highlands",
+      "routeOrder": 1,
+      "knownFor": "Protected mountain habitat near Quetta.",
+      "bestSeason": "Mar to Oct",
+      "riskLevel": "Medium",
+      "safetyNote": "Stay on marked paths and carry water.",
+      "mapQuery": "Hazarganji Chiltan National Park",
+      "verified": false
+    },
+    {
+      "id": "khojak-tunnel",
+      "name": "Khojak Pass and Tunnel",
+      "category": "heritage",
+      "division": "Pishin",
+      "district": "Killa Abdullah",
+      "route": "highlands",
+      "routeOrder": 4,
+      "knownFor": "Historic railway tunnel and mountain pass on the way to Chaman.",
+      "bestSeason": "Mar to Oct",
+      "riskLevel": "Medium",
+      "safetyNote": "Border region. Check travel advisories before you go.",
+      "mapQuery": "Khojak Tunnel Balochistan",
+      "verified": false
+    },
+    {
+      "id": "kan-mehtarzai",
+      "name": "Kan Mehtarzai Railway Station",
+      "category": "heritage",
+      "division": "Balochistan (verify district)",
+      "district": "Verify (possibly Killa Saifullah, Zhob division)",
+      "route": "highlands",
+      "routeOrder": 5,
+      "knownFor": "Described as Pakistan's highest railway station at 2,224 m. Opened 1921, rail service ended 1986.",
+      "bestSeason": "Apr to Oct",
+      "riskLevel": "Medium",
+      "safetyNote": "Remote. Confirm access with locals.",
+      "mapQuery": "Kan Mehtarzai railway station",
+      "verified": false
+    },
+    {
+      "id": "moola-chotok",
+      "name": "Moola Chotok",
+      "category": "nature",
+      "division": "Khuzdar",
+      "district": "Khuzdar",
+      "route": "central",
+      "routeOrder": 1,
+      "knownFor": "Canyon with a waterfall and green pools.",
+      "bestSeason": "Oct to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Rocky and slippery. Go with a guide and do not go in flood weather.",
+      "mapQuery": "Moola Chotok Khuzdar",
+      "verified": false
+    },
+    {
+      "id": "mehrgarh",
+      "name": "Mehrgarh",
+      "category": "heritage",
+      "division": "Sibi",
+      "district": "Kachhi",
+      "route": "central",
+      "routeOrder": 2,
+      "knownFor": "Neolithic site about 8,500 years old (from about 6500 BC), one of the earliest farming settlements in South Asia.",
+      "bestSeason": "Oct to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Check access and advisories first.",
+      "mapQuery": "Mehrgarh archaeological site",
+      "verified": false
+    },
+    {
+      "id": "pir-ghaib",
+      "name": "Pir Ghaib Waterfalls",
+      "category": "nature",
+      "division": "Sibi",
+      "district": "Kachhi",
+      "route": "central",
+      "routeOrder": 3,
+      "knownFor": "Waterfalls and palm trees in the Bolan area.",
+      "bestSeason": "Oct to Mar",
+      "riskLevel": "Medium",
+      "safetyNote": "Do not go during heavy rain. Check advisories first.",
+      "mapQuery": "Pir Ghaib Waterfall Bolan",
+      "verified": false
+    },
+    {
+      "id": "sibi-mela",
+      "name": "Sibi Mela",
+      "category": "heritage",
+      "division": "Sibi",
+      "district": "Sibi",
+      "route": "central",
+      "routeOrder": 4,
+      "knownFor": "Traditional winter cultural festival held in Sibi.",
+      "bestSeason": "Winter, check festival dates",
+      "riskLevel": "Medium",
+      "safetyNote": "Confirm the festival dates with the official source.",
+      "mapQuery": "Sibi Mela ground",
+      "verified": false
+    }
+  ],
+  "people": [
+    {
+      "id": "atta-shad",
+      "name": "Atta Shad",
+      "knownFor": "Balochi poet (1939 to 1997), born at Singani Sar near Turbat.",
+      "connectedPlace": "Singani Sar, Kech",
+      "verified": false
+    },
+    {
+      "id": "zahoor-shah-hashmi",
+      "name": "Syed Zahoor Shah Hashmi",
+      "knownFor": "Balochi linguist and writer (1926 to 1978) from Gwadar, credited with the first Balochi dictionary.",
+      "connectedPlace": "Gwadar",
+      "verified": false
+    },
+    {
+      "id": "gul-khan-nasir",
+      "name": "Mir Gul Khan Nasir",
+      "knownFor": "Balochi poet and historian (1914 to 1983) from Nushki.",
+      "connectedPlace": "Nushki",
+      "verified": false
+    },
+    {
+      "id": "chakar-khan-rind",
+      "name": "Mir Chakar Khan Rind",
+      "knownFor": "Baloch ruler and folk hero (about 1468 to 1565).",
+      "connectedPlace": "Sibi region",
+      "verified": false
+    },
+    {
+      "id": "naseer-khan-noori",
+      "name": "Mir Naseer Khan Noori",
+      "knownFor": "Khan of Kalat from 1749 to 1794 (about 1724 to 1794).",
+      "connectedPlace": "Kalat",
+      "verified": false
+    },
+    {
+      "id": "jinnah-ziarat",
+      "name": "Muhammad Ali Jinnah (Quaid-e-Azam)",
+      "knownFor": "Founder of Pakistan, who stayed at the Ziarat Residency in summer 1948 and died in Karachi on 11 September 1948.",
+      "connectedPlace": "Ziarat",
+      "verified": false
+    }
+  ],
+  "approximateRoadDistances": {
+    "note": "Approximate. Gwadar-Karachi (625 to 653 km) and Quetta-Ziarat (125 to 150 km) were confirmed with sources; Turbat-Quetta about 750 km and Gwadar-Quetta about 910 km are approximate. Check all others on Google Maps.",
+    "routes": [
+      {
+        "from": "Gwadar",
+        "to": "Karachi",
+        "km": "625 to 653",
+        "verified": true
+      },
+      {
+        "from": "Gwadar",
+        "to": "Ormara",
+        "km": 235,
+        "verified": false
+      },
+      {
+        "from": "Ormara",
+        "to": "Kund Malir",
+        "km": 145,
+        "verified": false
+      },
+      {
+        "from": "Kund Malir",
+        "to": "Karachi",
+        "km": 245,
+        "verified": false
+      },
+      {
+        "from": "Turbat",
+        "to": "Gwadar",
+        "km": 165,
+        "verified": false
+      },
+      {
+        "from": "Quetta",
+        "to": "Ziarat",
+        "km": "125 to 150",
+        "verified": true
+      },
+      {
+        "from": "Quetta",
+        "to": "Chaman",
+        "km": 130,
+        "verified": false
+      },
+      {
+        "from": "Quetta",
+        "to": "Sibi",
+        "km": 160,
+        "verified": false
+      },
+      {
+        "from": "Khuzdar",
+        "to": "Quetta",
+        "km": 300,
+        "verified": false
+      },
+      {
+        "from": "Turbat",
+        "to": "Quetta",
+        "km": 750,
+        "verified": false
+      },
+      {
+        "from": "Gwadar",
+        "to": "Quetta",
+        "km": 910,
+        "verified": false
+      }
+    ]
+  },
+  "stays": {
+    "note": "Only list stays you can source. Do not invent hotels, prices or ratings.",
+    "items": [
+      {
+        "name": "Quetta Serena Hotel",
+        "city": "Quetta",
+        "website": "https://www.serenahotels.com/quetta",
+        "verified": true
+      },
+      {
+        "name": "Zaver Pearl-Continental Gwadar",
+        "city": "Gwadar",
+        "website": "Official site not confirmed. Check on a booking site.",
+        "verified": false
+      },
+      {
+        "name": "Turbat",
+        "city": "Turbat",
+        "website": "No verified listing yet",
+        "verified": false
+      }
+    ]
+  },
+  "travelAdvisory": "The UK government advises against all travel to Balochistan (page updated 18 Nov 2026) and the US level was reported as Level 4 Do not travel (March 2025 report; check the current page). Show this banner in the app and never label any Balochistan place Low risk. Check official advisories, get any permission needed, and travel with a local guide."
+}
